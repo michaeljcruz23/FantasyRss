@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Yahoo Fantasy Football Matchup (Week 1)</title>
+    <link>https://football.fantasysports.yahoo.com/f1/287917/matchup?week=1&mid1=9&mid2=2</link>
+    <description>RSS feed wrapper for the provided Yahoo Fantasy Football matchup link.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 19 Aug 2025 21:15:28 +0000</lastBuildDate>
+    <ttl>60</ttl>
+
+    <item>
+      <title>Week 1 Matchup: Team 9 vs Team 2 (Yahoo Fantasy)</title>
+      <link>https://football.fantasysports.yahoo.com/f1/287917/matchup?week=1&mid1=9&mid2=2</link>
+      <guid isPermaLink="true">https://football.fantasysports.yahoo.com/f1/287917/matchup?week=1&mid1=9&mid2=2</guid>
+      <pubDate>Tue, 19 Aug 2025 21:15:28 +0000</pubDate>
+      <description>This item links to your Yahoo Fantasy Football Week 1 matchup page.</description>
+    </item>
+  </channel>
+</rss>
